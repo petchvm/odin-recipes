@@ -1,6 +1,6 @@
 # odin-recipes
 
-An Odin project designed the demonstrate my basic foundational HTML capabilities.
+A simple recipe site I built to practice HTML.
 
 It's just a simple HTML website containing 5 favorite Filipino dishes of mine plus a personal recipe for how I do my scrambled eggs!
 
