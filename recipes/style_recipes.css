@@ -1,5 +1,19 @@
+* {
+    box-sizing: border-box;
+}
+
+img {
+    border-style: solid;
+    border-width: 2px;
+    border-radius: 10px;
+    display: block;
+    margin: 0 auto;
+}
+
 body {
-    background-color: antiquewhite;
+    background-color: #ffe2e7;
+    max-width: 800px;
+    margin: 0 auto;
 }
 
 ul,
@@ -9,4 +23,25 @@ h1,
 h2,
 h3 {
     font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: darkgreen;
+}
+
+p,
+ul,
+li,
+a {
+    font-size: 20px;
+}
+
+h1 {
+    text-align: center;
+    padding: 8px;
+}
+
+a {
+    border-radius: 10px;
+    border-style: solid;
+    padding: 8px;
+    margin: 8px;
+    background-color: aliceblue;
 }
